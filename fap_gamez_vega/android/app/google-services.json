@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231555376671",
+    "project_id": "final-academic-project",
+    "storage_bucket": "final-academic-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231555376671:android:c449f981561927b199172a",
+        "android_client_info": {
+          "package_name": "com.example.fap_gamez_vega"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLe8zTNI4b-10cFXaeNVDrv-pLi4lHGE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
